@@ -1,1 +1,26 @@
-# ML
+# Machine Learning Model
+Machine Learning Model based on clustered data and K Neighbors Regression (multiple input/output) with z-score normalization
+
+## Data Clustering
+### pre-clustered data 
+![1](https://user-images.githubusercontent.com/60190424/165848978-860167fc-67c1-45ff-bd38-24f603f8e09e.PNG)
+
+### clustered data 
+![2](https://user-images.githubusercontent.com/60190424/165849086-109d875b-8e4b-4a2b-b696-1221558944c7.PNG)
+
+## K Neighbors Regressor
+Predict network speed at different altitude/locations/conditions
+
+### Parameters
+altitude/locations/network type/other conditions
+### Produced Output
+download speed / upload speed
+### Evaluation of Model
+Mean Absolute Error / Mean Square Error / Root Mean Square Error / R-squared score ("Accuracy")
+
+![3](https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG)
+
+
+
+
+
