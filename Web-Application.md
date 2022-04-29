@@ -6,6 +6,8 @@ Our website visualizes collected data, gives network speed predictions and provi
 
 ## Installation / Startup
 
+The source code for this will be found in the "flaskapp" branch.
+
 This web app uses the Flask framework and includes files written in Python, Javascript, HTML and CSS.
 
 In addition to the above, there are necessary modules used in Python that should be installed along with **flask** itself: **numpy, pandas and sklearn**.
