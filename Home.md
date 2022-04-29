@@ -19,12 +19,11 @@ The final deliverables of our project in aerial 5G network modeling will be:
 
 Our project consists of 4 main blocks:
 
-<img width="599" alt="Screen Shot 2022-04-28 at 5 55 01 PM" src="https://user-images.githubusercontent.com/74872384/165854316-beca4874-a9f8-4217-a8d4-697dcd7d3efe.png">
+<img width="700" src="https://user-images.githubusercontent.com/56105708/165998177-e7671444-308e-4a25-af3b-1748709825f9.PNG">
 
-
-1. Data collection with data collecting app
-2. Data storage with Google firebase real-time database
-3. Network data prediction with machine learning model
+1. Automated data collection (of network speeds) via Android app run on mobile device attached to drone
+2. Data storage with Google Firebase real-time database
+3. Data prediction with machine learning model
 4. Data visualization
 
 
