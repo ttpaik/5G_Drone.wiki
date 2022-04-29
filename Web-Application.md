@@ -22,6 +22,15 @@ This model is built upon an existing dataset (results.csv) and can be generated 
 python predict.py
 ```
 
+Last but not least, a Google Maps API key must be entered for full functionality.
+
+In the pred.html file, an individual key (obtained for free by Google Cloud) must be entered. This can be done by editing the following lines as such:
+```
+<script 
+        src="https://maps.googleapis.com/maps/api/js?key=YOURAPIKEY&callback=initMap&v=weekly">
+</script>
+```
+
 Finally, the website can be opened by running:
 ```
 python -m flask run 
