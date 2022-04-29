@@ -20,6 +20,11 @@ Mean Absolute Error / Mean Square Error / Root Mean Square Error / R-squared sco
 
 ![3](https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG)
 
+## 3. Installation
+1. Retrieve Data from the Google Firebase Realtime Database.
+2. Convert the JSON file retrieved by executing the JSON_to_CSV.py file
+3. Running the Linear_Reg.py will show predicted network speed, error rates, and accuracy.
+
 
 
 
