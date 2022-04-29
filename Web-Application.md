@@ -27,7 +27,7 @@ Finally, the website can be opened by running:
 python -m flask run 
 ```
 
-The website will run locally, which can be opened by doing a CTRL+click on the link displayed in terminal/
+The website will run locally, which can be opened by doing a CTRL+click on the link displayed in terminal.
 
 ## Prediction Map
 
