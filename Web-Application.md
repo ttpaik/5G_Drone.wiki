@@ -54,4 +54,18 @@ Latitude and longitude is specified by clicking anywhere on the map, which will 
 
 ## Data Visualization
 
+The Data Visualization page is meant to be a tool for viewing collected data and comparing effects of location and altitude on 5G connection speeds.  These visualization tools are based on data collected using our mobile application and was created using Python's plotly library.
+
+This section contains a 2D map with a heatmap of connection speeds that can be navigated by clicking and dragging on the map.  The scroll wheel can also be used to zoom in on various sections and points of interest.
+
+![07175f82ae2daccb063a5dcc1ba5da2f](https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png)
+
+Heatmap with part of Boston University's West Campus
+
+There is a 3D plot based off of latitude, longitude and altitude for comparing the connection speeds as altitude increases.
+
+![78a32a1dded483f0e4469a1732759efe](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
+
+3D plot of Boston University's Student Village 2 building
+
 
