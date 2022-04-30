@@ -2,7 +2,7 @@ The purpose of our website is to provide insight to our project.
 
 Our website visualizes collected data, gives network speed predictions and provides background information about both the team and the project.
 
-## Installation / Startup
+## 1. Installation / Startup
 
 The source code for this will be found in the "flaskapp" branch.
 
@@ -38,7 +38,7 @@ python -m flask run
 
 The website will run locally, which can be opened by doing a CTRL+click on the link displayed in terminal.
 
-## Prediction Map
+## 2. Prediction Map
 
 In the prediction map page, you will find an interactive map.
 
@@ -50,7 +50,7 @@ Latitude and longitude is specified by clicking anywhere on the map, which will 
 
 <img width="650" src="https://user-images.githubusercontent.com/56105708/165880453-9a0b72ca-5c91-44f8-991a-776e0282c323.PNG">
 
-## Data Visualization
+## 3. Data Visualization
 
 The Data Visualization page is meant to be a tool for viewing collected data and comparing effects of location and altitude on 5G connection speeds.  These visualization tools are based on data collected using our mobile application and was created using Python's plotly library.
 
