@@ -1,4 +1,4 @@
-# Machine Learning Model
+
 Our machine learning model utilizes data clustering and implements a K Neighbors Regressor model with multiple inputs and outputs.
 
 The source code for this model can be found in Linear_Reg.py, which would create the pickle object for the model and output in terminal/
