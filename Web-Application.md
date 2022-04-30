@@ -1,5 +1,3 @@
-# Web App
-
 The purpose of our website is to provide insight to our project.
 
 Our website visualizes collected data, gives network speed predictions and provides background information about both the team and the project.
