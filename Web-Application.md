@@ -2,7 +2,7 @@ The purpose of our website is to provide insight to our project.
 
 Our website visualizes collected data, gives network speed predictions and provides background information about both the team and the project.
 
-## 1. Installation / Startup
+## 1. Installation
 
 The source code for this will be found in the "flaskapp" branch.
 
