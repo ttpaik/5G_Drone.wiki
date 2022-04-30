@@ -1,4 +1,3 @@
-# 5G Aerial Network Modeling
 
 ## Demo Video
 
