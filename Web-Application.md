@@ -60,7 +60,7 @@ This section contains a 2D map with a heatmap of connection speeds that can be n
 
 Heatmap with part of Boston University's West Campus
 
-There is a 3D plot based off of latitude, longitude and altitude for comparing the connection speeds as altitude increases.
+There is a 3D plot based off of latitude, longitude and altitude for comparing the connection speeds as altitude increases.  This can be navigated similarly to the heatmap.
 
 ![78a32a1dded483f0e4469a1732759efe](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
 
