@@ -22,11 +22,11 @@ Select type of test
 To end testing, select “Reinitialize SDK” and close application
 
 
-## 2. Data Management
+## 3. Data Management
 
 When a test is run, its results are automatically sent to our Google Firebase database for use in our predictive model and data visualization.  
 
-## 3. Demo Video
+## 4. Demo Video
 
 [![IMAGE](https://github.com/Charlieletscode/AtntBlueTeamApp/blob/master/Untitled.png)](https://youtu.be/IevLD48jODc)
 https://youtu.be/IevLD48jODc
