@@ -1,3 +1,6 @@
+Our data collection mobile application is written in Kotlin and uses the Ookla Speedtest SDK to automate the speed testing process for data collection.  When a test is run, its results are automatically sent to our Google Firebase database for use in our predictive model and data visualization.  There are options to continuously run tests every 10-20 seconds, even when the application is minimized.  This process greatly reduces the time it takes to assemble data and allows for use even when separated from the mobile device, such as when it is being flown by a drone in the air.
+
+
 ## 1. Installation <br />
 Get [Google api keys](https://console.cloud.google.com/apis/enableflow?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=09:99:E5:A3:47:98:40:10:17:0B:8F:3C:53:11:58:19:1C:62:AE:CA;com.example.myapplication&project=capable-code-313408&pli=1)<br />
 Get Ookla SDK keys and<br />
