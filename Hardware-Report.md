@@ -4,7 +4,7 @@
 The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, and a Samsung Galaxy A32 5G Android phone for collection of 5G network upload/download speed at various altitudes and conditions. For the purpose of data collection, other types of 5G phones can be attached to any kind of drone to complete this process. Our selection of these specific drone and phone was due to the recommendation of our client, and to fit the budget of $500 that was given for this project.
 
 ## Bill of Materials
-### Drone Bill of Materials
+### Drone
 | Item | Cost | Notes |
 | ---         |     ---     |          --- |
 | Drone | $235.88     | QWinOut DIY F450 Quadcopter Dronekit|
@@ -22,7 +22,7 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |Drone Load-Weight| < 500g |
 |Drone Total Dimension| 10.39 x 10.28 x 5.28 in |
 
-### Phone Bill of Materials
+### Phone
 | Item | Cost | Notes |
 | ---         |     ---     |          --- |
 | 5G Android Phone | Provided by Project Sponsor (Client) | Samsung Galaxy A32 5G|
