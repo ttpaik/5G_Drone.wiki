@@ -51,7 +51,7 @@ For putting together the drone parts from the kit, we referred to the video of t
 The Flight control unit has many ports, that are organized as follows.
 |![manual](https://user-images.githubusercontent.com/60190424/166834987-ce9aee00-7213-4b4d-89d8-40153f027664.PNG)|
 |:--:|
-| *Image of Flight Control Unit* |
+| *Image of Flight Control Unit Specification* |
 
 The complete installment of the drone with connected receiver, motor is shown as below.
 |![instal](https://user-images.githubusercontent.com/60190424/166835274-abea05c9-0bc1-4bd9-8b69-91ca6bc5f2e8.jpg)|
