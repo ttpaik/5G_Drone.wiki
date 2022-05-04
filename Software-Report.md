@@ -1,40 +1,95 @@
+# Untitled
+
 # Machine Learning Model
+
+---
 
 Our machine learning model utilizes data clustering and implements a K Neighbors Regressor model with multiple inputs and outputs.
 
 The source code for this model can be found in Linear_Reg.py, which would create the pickle object for the model and output in terminal/
 
-## 1. Installation
-1. Retrieve Data from the Google Firebase Realtime Database.
-2. Convert the JSON file retrieved by executing the JSON_to_CSV.py file
-3. Running the Linear_Reg.py will show predicted network speed, error rates, and accuracy.
+## 1. Data Retrieval
 
-## 2. Data Clustering
-As pictured below, our model will first cluster, or group, data points by altitude.
-### Pre-clustered Data 
-![1](https://user-images.githubusercontent.com/60190424/165848978-860167fc-67c1-45ff-bd38-24f603f8e09e.PNG)
+1. All the collected network data is saved in **Google Firebase Realtime Database**.
+2. The database is structured with following format:
+    
+    timestamp (ex: 1646458797415)
+    
+    |_ altitude
+    
+    |_ downloadspeed
+    
+    |_ Latitude
+    
+    |_ Longitude
+    
+    |_ ipaddress ...
+    
+3. From the database, dataset can be easily extracted as a JSON file.
 
-### Clustered Data 
-![2](https://user-images.githubusercontent.com/60190424/165849086-109d875b-8e4b-4a2b-b696-1221558944c7.PNG)
+## 2. Data Preprocessing
 
-## 3. K Neighbors Regressor
-The regressor model predicts network speeds with multiple parameters/outputs and evaluates it.
+1. Extracted dataset is converted by executing “JSON_to_CSV.py file”
+2. JSON_to_CSV.py converts dataset stored in a JSON file to a CSV file, which enables easy parsing.
+
+## 3. Data Clustering
+
+1. After retrieving the network dataset, our ML model first clusters the data points by altitude.
+2. Data clustering reduces error rates by minimizing noise level in the dataset. (Jin X., Han J. (2011) K-Means Clustering. In: Sammut C., Webb G.I. (eds) Encyclopedia of Machine Learning. Springer, Boston, MA. [https://doi.org/10.1007/978-0-387-30164-8_425](https://doi.org/10.1007/978-0-387-30164-8_425))
+
+![Screen Shot 2022-05-04 at 5.55.48 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_5.55.48_PM.png)
+
+1. Network data is collected from numerous altitude values. Our clustering algorithm gathers datapoints, which have similar altitudes and outputs mean download speed and upload speed.
+    
+    ![Screen Shot 2022-05-04 at 6.01.24 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.01.24_PM.png)
+    
+
+### Pre-clustered Data
+
+![https://user-images.githubusercontent.com/60190424/165848978-860167fc-67c1-45ff-bd38-24f603f8e09e.PNG](https://user-images.githubusercontent.com/60190424/165848978-860167fc-67c1-45ff-bd38-24f603f8e09e.PNG)
+
+### Clustered Data
+
+![https://user-images.githubusercontent.com/60190424/165849086-109d875b-8e4b-4a2b-b696-1221558944c7.PNG](https://user-images.githubusercontent.com/60190424/165849086-109d875b-8e4b-4a2b-b696-1221558944c7.PNG)
+
+## 4. K Neighbors Regressor
+
+The project uses machine learning algorithm of K-Neighbors Regressor for network speed prediction. The model is trained with altitude, latitude and longitude values and outputs download speed and upload speed.
 
 ### Parameters
+
 Altitude, Latitude, Longitude
+
 ### Produced Output
+
 Download speed, Upload speed
-### Evaluation of Model
+
+![Screen Shot 2022-05-04 at 6.06.52 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.06.52_PM.png)
+
+→ Linear_Reg.py file
+
+## 5. Hyper parameter tuning cross-validation using GridSearchCV
+
+The K-Neighbors Regressor has various parameters for tuning. The project utilizes GridSearchCV object to find the best parameter that fits our model and our network dataset. While searching for the best parameters, it also conducts 3 cross-validation with the training dataset for hyper parameters validation.
+
+![Screen Shot 2022-05-04 at 6.11.54 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.11.54_PM.png)
+
+## 6. Evaluation of Model
+
+With the best parameters for our model, our project builds the best K-Neighbors Regressor model that fits our dataset. Then, the model is evaluated with the test dataset and various evaluation metrics (Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score ("Accuracy"))
+
+![Screen Shot 2022-05-04 at 6.16.05 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.16.05_PM.png)
+
 Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score ("Accuracy")
 
-![3](https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG)
+![https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG](https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG)
 
 # Mobile Application
 
 Our data collection mobile application is written in Kotlin and uses the Ookla Speedtest SDK to automate the speed testing process for data collection.  There are options to continuously run tests every 10-20 seconds, even when the application is minimized.  This process greatly reduces the time it takes to assemble data and allows for use even when separated from the mobile device, such as when it is being flown by a drone in the air.
 
-
 ## 1. Installation <br />
+
 Get [Google api keys](https://console.cloud.google.com/apis/enableflow?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=09:99:E5:A3:47:98:40:10:17:0B:8F:3C:53:11:58:19:1C:62:AE:CA;com.example.myapplication&project=capable-code-313408&pli=1)<br />
 Get Ookla SDK keys and<br />
 val testConfigBgSpeed = "..."<br />
@@ -54,15 +109,15 @@ Select type of test
 
 To end testing, select “Reinitialize SDK” and close application
 
-
 ## 3. Data Management
 
-When a test is run, its results are automatically sent to our Google Firebase database for use in our predictive model and data visualization.  
+When a test is run, its results are automatically sent to our Google Firebase database for use in our predictive model and data visualization.
 
 ## 4. Demo Video
 
-[![IMAGE](https://github.com/Charlieletscode/AtntBlueTeamApp/blob/master/Untitled.png)](https://youtu.be/IevLD48jODc)
-https://youtu.be/IevLD48jODc
+[https://youtu.be/IevLD48jODc](https://youtu.be/IevLD48jODc)
+
+![https://github.com/Charlieletscode/AtntBlueTeamApp/blob/master/Untitled.png](https://github.com/Charlieletscode/AtntBlueTeamApp/blob/master/Untitled.png)
 
 # Web Application
 
@@ -79,29 +134,37 @@ This web app uses the Flask framework and includes files written in Python, Java
 In addition to the above, there are necessary modules used in Python that should be installed along with **flask** itself: **numpy, pandas and sklearn**.
 
 Each can be installed by running:
+
 ```
 pip install _modulename_
+
 ```
 
 Prior to running the website, an up-to-date machine learning model must be created in the form of a "pickle", a Python serializable object.
 
 This model is built upon an existing dataset (results.csv) and can be generated by running the prediction file as below:
+
 ```
 python predict.py
+
 ```
 
 Last but not least, a Google Maps API key must be entered for full functionality.
 
 In the pred.html file, an individual key (obtained for free by Google Cloud) must be entered. This can be done by editing the following lines as such:
+
 ```
-<script 
-        src="https://maps.googleapis.com/maps/api/js?key=YOURAPIKEY&callback=initMap&v=weekly">
+<script
+        src="<https://maps.googleapis.com/maps/api/js?key=YOURAPIKEY&callback=initMap&v=weekly>">
 </script>
+
 ```
 
 Finally, the website can be opened by running:
+
 ```
-python -m flask run 
+python -m flask run
+
 ```
 
 The website will run locally, which can be opened by doing a CTRL+click on the link displayed in terminal.
@@ -116,7 +179,7 @@ Altitude can be specified through the textbox above the map (if input is invalid
 
 Latitude and longitude is specified by clicking anywhere on the map, which will immediately display the prediction.
 
-<img width="650" src="https://user-images.githubusercontent.com/56105708/165880453-9a0b72ca-5c91-44f8-991a-776e0282c323.PNG">
+<img width="650" src="[https://user-images.githubusercontent.com/56105708/165880453-9a0b72ca-5c91-44f8-991a-776e0282c323.PNG](https://user-images.githubusercontent.com/56105708/165880453-9a0b72ca-5c91-44f8-991a-776e0282c323.PNG)">
 
 ## 3. Data Visualization
 
@@ -124,13 +187,12 @@ The Data Visualization page is meant to be a tool for viewing collected data and
 
 This section contains a 2D map with a heatmap of connection speeds that can be navigated by clicking and dragging on the map.  The scroll wheel can also be used to zoom in on various sections and points of interest.
 
-![07175f82ae2daccb063a5dcc1ba5da2f](https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png)
+![https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png](https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png)
 
 Heatmap with part of Boston University's West Campus
 
 There is a 3D plot based off of latitude, longitude and altitude for comparing the connection speeds as altitude increases.  This can be navigated similarly to the heatmap.
 
-![78a32a1dded483f0e4469a1732759efe](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
+![https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
 
 3D plot of Boston University's Student Village 2 building
-
