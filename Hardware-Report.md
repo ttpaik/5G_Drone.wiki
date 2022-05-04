@@ -53,6 +53,10 @@ The Flight control unit has many ports, that are organized as follows.
 |:--:|
 | *Image of Flight Control Unit* |
 
+The complete installment of the drone with connected receiver, motor is shown as below.
+|![instal](https://user-images.githubusercontent.com/60190424/166835274-abea05c9-0bc1-4bd9-8b69-91ca6bc5f2e8.jpg)|
+|:--:|
+| *Image of Connections to Flight Control Unit* |
 
 ## Drone Regulations
 The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
