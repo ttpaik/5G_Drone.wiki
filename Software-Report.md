@@ -36,13 +36,13 @@ The source code for this model can be found in Linear_Reg.py, which would create
 
 1. After retrieving the network dataset, our ML model first clusters the data points by altitude.
 2. Data clustering reduces error rates by minimizing noise level in the dataset. (Jin X., Han J. (2011) K-Means Clustering. In: Sammut C., Webb G.I. (eds) Encyclopedia of Machine Learning. Springer, Boston, MA. [https://doi.org/10.1007/978-0-387-30164-8_425](https://doi.org/10.1007/978-0-387-30164-8_425))
-
-![Screen Shot 2022-05-04 at 5.55.48 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_5.55.48_PM.png)
+<img width="367" alt="Screen Shot 2022-05-04 at 6 17 45 PM" src="https://user-images.githubusercontent.com/74872384/166834637-3a5a2b0d-37f5-4ae5-b2d7-1b6df06636bd.png">
 
 1. Network data is collected from numerous altitude values. Our clustering algorithm gathers datapoints, which have similar altitudes and outputs mean download speed and upload speed.
     
-    ![Screen Shot 2022-05-04 at 6.01.24 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.01.24_PM.png)
     
+<img width="345" alt="Screen Shot 2022-05-04 at 6 18 33 PM" src="https://user-images.githubusercontent.com/74872384/166834720-54570567-8fbe-4533-8d1c-0d40d23c23f1.png">
+
 
 ### Pre-clustered Data
 
@@ -64,21 +64,20 @@ Altitude, Latitude, Longitude
 
 Download speed, Upload speed
 
-![Screen Shot 2022-05-04 at 6.06.52 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.06.52_PM.png)
-
+<img width="728" alt="Screen Shot 2022-05-04 at 6 19 08 PM" src="https://user-images.githubusercontent.com/74872384/166834755-6de3dd5f-2d2b-4f41-935a-121865b388f1.png">
 → Linear_Reg.py file
 
 ## 5. Hyper parameter tuning cross-validation using GridSearchCV
 
 The K-Neighbors Regressor has various parameters for tuning. The project utilizes GridSearchCV object to find the best parameter that fits our model and our network dataset. While searching for the best parameters, it also conducts 3 cross-validation with the training dataset for hyper parameters validation.
-
-![Screen Shot 2022-05-04 at 6.11.54 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.11.54_PM.png)
+<img width="691" alt="Screen Shot 2022-05-04 at 6 19 42 PM" src="https://user-images.githubusercontent.com/74872384/166834825-7879e2c9-7956-4841-8cdd-d33d62868aa7.png">
 
 ## 6. Evaluation of Model
 
 With the best parameters for our model, our project builds the best K-Neighbors Regressor model that fits our dataset. Then, the model is evaluated with the test dataset and various evaluation metrics (Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score ("Accuracy"))
 
-![Screen Shot 2022-05-04 at 6.16.05 PM.png](Untitled%207e5678c8fd7e4da3a3a4b7f224b80160/Screen_Shot_2022-05-04_at_6.16.05_PM.png)
+<img width="925" alt="Screen Shot 2022-05-04 at 6 20 12 PM" src="https://user-images.githubusercontent.com/74872384/166834880-f6fb396e-520b-4984-b7bc-92dd40944dea.png">
+
 
 Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score ("Accuracy")
 
