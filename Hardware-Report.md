@@ -45,7 +45,8 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 | *Image of 5G Android Phone* |
 
 ## Drone Regulations
-The biggest challenge in collecting data comes from the regulations that the FAA has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
+The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
+
 * Download FAA's B4UFLY Mobile App, which provides real-time information about airspace restrictions and other information to help you fly safely   https://www.faa.gov/uas/recreational_fliers/where_can_i_fly/b4ufly/
 * Use the Low Altitude Authorization and Notification Capability (LAANC) applications, which provide real-time information about airspace restrictions and near-real time airspace authorizations   https://www.faa.gov/uas/programs_partnerships/data_exchange/
 * Airspace 101 - Rules of the Sky   https://www.faa.gov/uas/recreational_fliers/where_can_i_fly/airspace_101/
