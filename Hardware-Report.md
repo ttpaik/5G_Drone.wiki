@@ -9,8 +9,8 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 | Drone | $235.88     | QWinOut DIY F450 Quadcopter Dronekit|
 | Landing Gear     | $7.89       | ShareGoo Universal Tall Landing Gear      |
 | Battery   | $25.19     | 25C 2200mAh 11.1V Lipo Battery    |
-| Receiver     | $15.99 | Radiolink R8EF RC Receiver/Transmitter     |
-| Flight Controller    | $19.88| QWinOut V2.3 KK Flight Control Unit      |
+| Receiver/Controller     | $15.99 | Radiolink R8EF RC Receiver/Transmitter     |
+| Flight Control Unit    | $19.88| QWinOut V2.3 KK Flight Control Unit      |
 |**Total**|**$304.83**|
 
 ### Drone Dimensions
@@ -35,5 +35,19 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |![wing](https://user-images.githubusercontent.com/60190424/166828037-5c5d9df8-4c15-4659-8dbe-9429dc362b2a.PNG)|
 |:--:|
 | *Image of Drone Wings* |
+|![landing gear](https://user-images.githubusercontent.com/60190424/166829459-f4b5a9ae-afd6-461b-aa2e-836d82eda500.PNG)|
+|:--:|
+| *Image of Landing Gear* |
+|![battery](https://user-images.githubusercontent.com/60190424/166829523-05fd468b-0844-4012-9d9e-4b532b4b6fff.PNG)|
+|:--:|
+| *Image of Battery* |
+|![flight cpu](https://user-images.githubusercontent.com/60190424/166829569-0bb9d16f-8c17-4689-946b-2108eb11cee3.PNG)|
+|:--:|
+| *Image of Flight Control Unit* |
+|![control_receive](https://user-images.githubusercontent.com/60190424/166829624-6751b9dd-d0b8-4282-a076-eba7c08d6d43.PNG)|
+|:--:|
+| *Image of Controller/Receiver* |
+
+
 
 
