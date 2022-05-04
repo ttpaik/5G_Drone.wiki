@@ -58,6 +58,11 @@ The complete installment of the drone with connected receiver, motor is shown as
 |:--:|
 | *Image of Connections to Flight Control Unit* |
 
+## Drone Footage
+|https://user-images.githubusercontent.com/60190424/166836968-b9c5d7f5-12df-4502-8ffd-ff80964e4b40.mp4|
+|:--:|
+| *Footage of Drone Flying* |
+
 ## Drone Regulations
 The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
 
