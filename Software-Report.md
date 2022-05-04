@@ -81,6 +81,10 @@ Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score 
 
 ![https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG](https://user-images.githubusercontent.com/60190424/165849944-03a0879c-6705-4d79-bf05-14cfae1c5ad2.PNG)
 
+## 7. Requirements
+
+`pandas==1.4.2 numpy==1.22.3 scipy==1.1.0 joblib==0.11 threadpoolctl==2.0.0 cython==0.29.24 matplotlib==2.2.3 scikit-image==0.14.5 seaborn==0.9.0 memory_profiler==0.57.0 pytest==5.0.1 pytest-cov==2.9.0 flake8==3.8.2 mypy==0.770 pyamg==4.0.0 sphinx==4.0.1 sphinx-gallery==0.7.0 numpydoc==1.0.0 Pillow==7.1.2 sphinx-prompt==1.3.0 sphinxext-opengraph==0.4.2 scikit-learn==0.24`
+
 # Mobile Application
 
 Our data collection mobile application is written in Kotlin and uses the Ookla Speedtest SDK to automate the speed testing process for data collection.  There are options to continuously run tests every 10-20 seconds, even when the application is minimized.  This process greatly reduces the time it takes to assemble data and allows for use even when separated from the mobile device, such as when it is being flown by a drone in the air.
