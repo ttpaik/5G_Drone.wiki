@@ -45,6 +45,15 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |![phone](https://user-images.githubusercontent.com/60190424/166830061-a53f44de-d39b-4536-9614-4fc040be4209.PNG)|
 | *Image of 5G Android Phone* |
 
+## Set-Up
+For putting together the drone parts from the kit, we referred to the video of the drone kit product: https://www.amazon.com/vdp/e81eeb54f7d24da7b81d0e13521938b6?product=B0824RHXZN&ref=cm_sw_em_r_ib_dtVeAsykkK6Szlc
+
+The Flight control unit has many ports, that are organized as follows.
+|![manual](https://user-images.githubusercontent.com/60190424/166834987-ce9aee00-7213-4b4d-89d8-40153f027664.PNG)|
+|:--:|
+| *Image of Flight Control Unit* |
+
+
 ## Drone Regulations
 The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
 
