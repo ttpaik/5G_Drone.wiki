@@ -13,13 +13,26 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |**Total**|**$304.83**|
 
 ### Drone Dimensions
-| Requirements | Measurement |
+| Requirement | Measurement |
 | ---| ---|
 |Power Supply| 11.1V, 2200mAh for Drone|
-|Drone Dimensions| Weight: 4.15lb / Load-Weight: < 500g / Total Dimension: 10.39 x 10.28 x 5.28 in|
+|Drone Weight| 4.15lb |
+|Drone Load-Weight| < 500g |
+|Drone Total Dimension| 10.39 x 10.28 x 5.28 in |
 
 ## Phone Bill of Materials
 | Item | Cost | Notes |
 | ---         |     ---     |          --- |
 | 5G Android Phone | Provided by Project Sponsor (Client) | Samsung Galaxy A32 5G|
 | 5G SIM Card     | Provided by Project Sponsor (Client)| Provider: AT&T (unlimited, unthrottled, 5G service)
+
+## Image of Components
+|![drone body](https://user-images.githubusercontent.com/60190424/166828023-316d6101-5146-486d-917b-e93b8b20d248.PNG)|
+|:--:|
+| *Image of Drone Body* |
+
+|![wing](https://user-images.githubusercontent.com/60190424/166828037-5c5d9df8-4c15-4659-8dbe-9429dc362b2a.PNG)|
+|:--:|
+| *Image of Drone Wings* |
+
+
