@@ -31,7 +31,6 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |![drone body](https://user-images.githubusercontent.com/60190424/166828023-316d6101-5146-486d-917b-e93b8b20d248.PNG)|
 |:--:|
 | *Image of Drone Body* |
-
 |![wing](https://user-images.githubusercontent.com/60190424/166828037-5c5d9df8-4c15-4659-8dbe-9429dc362b2a.PNG)|
 |:--:|
 | *Image of Drone Wings* |
@@ -47,6 +46,14 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |![control_receive](https://user-images.githubusercontent.com/60190424/166829624-6751b9dd-d0b8-4282-a076-eba7c08d6d43.PNG)|
 |:--:|
 | *Image of Controller/Receiver* |
+|![phone](https://user-images.githubusercontent.com/60190424/166830061-a53f44de-d39b-4536-9614-4fc040be4209.PNG)|
+|:--:|
+| *Image of 5G Android Phone* |
+|![sim](https://user-images.githubusercontent.com/60190424/166830120-3e9aaa16-971d-4722-94e9-539d736d2d0e.PNG)|
+|:--:|
+| *Image of 5G Simcard* |
+
+
 
 
 
