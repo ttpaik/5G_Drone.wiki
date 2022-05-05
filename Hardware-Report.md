@@ -63,10 +63,11 @@ The complete installment of the drone with connected receiver, motor is shown as
 | *Image of Connections to Flight Control Unit* |
 
 
-![IMG_7906](https://user-images.githubusercontent.com/56003386/166866475-a9c3e7d2-c240-4bd5-9b7a-ba48a3339dfb.PNG)
-![IMG_7907](https://user-images.githubusercontent.com/56003386/166866479-64b578d4-e501-48f4-9e34-ff50f68e1e2a.PNG)
+|![IMG_7906](https://user-images.githubusercontent.com/56003386/166866475-a9c3e7d2-c240-4bd5-9b7a-ba48a3339dfb.PNG)|
 |:--:|
 | *Radiolink-EN application for pairing and configuration of transmitter* |
+|![IMG_7907](https://user-images.githubusercontent.com/56003386/166866479-64b578d4-e501-48f4-9e34-ff50f68e1e2a.PNG)|
+|:--:|
 | *Application can be connect to transmitter/controller to change flight control and settings* |
 
 ### Drone Footage
