@@ -179,7 +179,7 @@ python predict.py
 
 Last but not least, a Google Maps API key must be entered for full functionality.
 
-In the pred.html file, an individual key (obtained for free by Google Cloud) must be entered. This can be done by editing the following lines as such:
+In the pred.html file (lines 91-93), an individual key (obtained for free by Google Cloud) must be entered. This can be done by editing the following lines as such:
 
 ```
 <script
