@@ -93,7 +93,8 @@ Our data collection mobile application is written in Kotlin and uses the Ookla S
 
 build.gradle version should be under 
 
-```compileSdkVersion 31
+```
+compileSdkVersion 31
 dependencies {
     implementation fileTree(dir: 'libs', include: ['*.jar'])
     implementation 'com.karumi:dexter:6.2.2'
@@ -122,7 +123,8 @@ dependencies {
         implementation project(":sdk")
     } else {
         implementation 'com.ookla.speedtest.sdk:speedtest-sdk:2.0.0.100'
-    }```
+    }
+```
 
 ## 1. Installation <br />
 
