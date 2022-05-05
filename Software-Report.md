@@ -91,20 +91,56 @@ Mean Absolute Error, Mean Square Error, Root Mean Square Error, R-squared score 
 
 Our data collection mobile application is written in Kotlin and uses the Ookla Speedtest SDK to automate the speed testing process for data collection.  There are options to continuously run tests every 10-20 seconds, even when the application is minimized.  This process greatly reduces the time it takes to assemble data and allows for use even when separated from the mobile device, such as when it is being flown by a drone in the air.
 
+build.gradle version should be under 
+
+compileSdkVersion 31
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'com.karumi:dexter:6.2.2'
+    implementation "org.jetbrains.kotlin:kotlin-stdlib-jdk7:$kotlin_version"
+    implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.0.1"
+    implementation 'androidx.appcompat:appcompat:1.1.0'
+    implementation 'androidx.core:core-ktx:1.2.0'
+    implementation 'androidx.constraintlayout:constraintlayout:1.1.3'
+    implementation 'com.android.support:support-annotations:28.0.0'
+    implementation 'com.android.support:multidex:1.0.2'
+    implementation 'com.tzx.json:jsonhandleview:1.2.2'
+    implementation 'com.android.support:support-compat:28.0.0'
+    implementation 'com.android.support:design:28.0.0'
+    implementation platform('com.google.firebase:firebase-bom:29.1.0')
+    implementation 'com.google.firebase:firebase-analytics-ktx'
+    implementation 'com.google.firebase:firebase-database-ktx:19.7.0'
+    implementation 'com.google.firebase:firebase-firestore-ktx:22.1.2'
+    implementation 'com.google.android.gms:play-services-maps:18.0.2'
+    implementation 'com.google.android.gms:play-services-location:19.0.1'
+
+    testImplementation 'junit:junit:4.12'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.1'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.2.0'
+
+    if (findProject(':sdk') != null) {
+        implementation project(":sdk")
+    } else {
+        implementation 'com.ookla.speedtest.sdk:speedtest-sdk:2.0.0.100'
+    }
+
 ## 1. Installation <br />
 
 The source code for this will be found in the "master" branch.
 
 This Phone app uses the Android studio buildup with js, kotlin, gradle, and java
 
-To install this app you have to download it and also with the android studio app
+To install this app you have to download it PLease follow the following steps
 
-Get [Google api keys](https://console.cloud.google.com/apis/enableflow?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=09:99:E5:A3:47:98:40:10:17:0B:8F:3C:53:11:58:19:1C:62:AE:CA;com.example.myapplication&project=capable-code-313408&pli=1)<br />
-Get Ookla SDK keys and<br />
-set up  ```val testConfigBgSpeed = "..."```<br />
-set up  ```val testConfigBgScan =  "..."```
+First, Download android studio and the master branch.
 
-Then the phone app should be functioning 
+In the google_maps_api.xml file, replace the exclamation mark (!) symbols located on lines 23 with your Google api keys
+
+In the MainActivity.kt file, replace the exclamation mark (!) symbols located on lines 43, 44 with your OOKLA SDK keys
+
+In the MapsActivity.kt file, replace the exclamation mark (!) symbols located on lines 43, 44, 45 with your OOKLA SDK configuration
+
+Lastly, build up the app then the phone app should be functioning
 
 ## 2. Usage
 
