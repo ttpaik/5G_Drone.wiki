@@ -29,7 +29,8 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 | ---         |     ---     |          --- |
 | 5G Android Phone | Provided by Project Sponsor (Client) | Samsung Galaxy A32 5G|
 | 5G SIM Card     | Provided by Project Sponsor (Client)| Provider: AT&T (unlimited, unthrottled, 5G service)
-## 3. Drone Details
+
+## 3. Media
 
 ### Image of Components
 |![drone body](https://user-images.githubusercontent.com/60190424/166828023-316d6101-5146-486d-917b-e93b8b20d248.PNG)|
