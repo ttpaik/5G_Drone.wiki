@@ -226,4 +226,8 @@ There is a 3D plot based off of latitude, longitude and altitude for comparing t
 
 ![https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
 
-3D plot of Boston University's Student Village 2 building
+| *3D plot of Boston University's Student Village 2 building* |
+
+![6ede7f6c8ff9395db03d7dbd254b76de](https://user-images.githubusercontent.com/56003386/166866965-dc868aa7-a82c-43da-802a-8f4626c68c56.png)
+
+
