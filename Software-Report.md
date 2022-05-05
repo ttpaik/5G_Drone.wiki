@@ -214,20 +214,21 @@ Latitude and longitude is specified by clicking anywhere on the map, which will 
 
 ## 4. Data Visualization
 
-The Data Visualization page is meant to be a tool for viewing collected data and comparing effects of location and altitude on 5G connection speeds.  These visualization tools are based on data collected using our mobile application and was created using Python's plotly library.
+The Data Visualization page is meant to be a tool for viewing collected data and comparing effects of location and altitude on 5G connection speeds.  These visualization tools are based on data collected using our mobile application and was created using Python's Plotly library.  The Plotly platform allows for online hosting of created plots based on collected data.  It will automatically update as new data points are added to the platform.  Changes are reflected on web application.
 
 This section contains a 2D map with a heatmap of connection speeds that can be navigated by clicking and dragging on the map.  The scroll wheel can also be used to zoom in on various sections and points of interest.
 
 ![https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png](https://user-images.githubusercontent.com/56003386/166082387-7bf3add6-eded-48dd-93c2-00dda37990d2.png)
-
-Heatmap with part of Boston University's West Campus
+|:--:|
+| *Heatmap with part of Boston University's West Campus* |
 
 There is a 3D plot based off of latitude, longitude and altitude for comparing the connection speeds as altitude increases.  This can be navigated similarly to the heatmap.
 
 ![https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png](https://user-images.githubusercontent.com/56003386/166082629-506c52f7-19b2-43ba-badb-51e6f7976539.png)
-
+|:--:|
 | *3D plot of Boston University's Student Village 2 building* |
 
 ![6ede7f6c8ff9395db03d7dbd254b76de](https://user-images.githubusercontent.com/56003386/166866965-dc868aa7-a82c-43da-802a-8f4626c68c56.png)
-
+|:--:|
+| *Plotly online platform for hosting interactive plots* |
 
