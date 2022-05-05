@@ -134,7 +134,7 @@ This Phone app uses the Android studio buildup with js, kotlin, gradle, and java
 
 To install this app you have to download it PLease follow the following steps
 
-First, Download android studio and the master branch.
+First, Download android studio and the mobileapplication branch.
 
 In the google_maps_api.xml file, replace the exclamation mark (!) symbols located on lines 23 with your Google api keys
 
