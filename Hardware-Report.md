@@ -29,6 +29,7 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 | ---         |     ---     |          --- |
 | 5G Android Phone | Provided by Project Sponsor (Client) | Samsung Galaxy A32 5G|
 | 5G SIM Card     | Provided by Project Sponsor (Client)| Provider: AT&T (unlimited, unthrottled, 5G service)
+## 3. Drone Details
 
 ### Image of Components
 |![drone body](https://user-images.githubusercontent.com/60190424/166828023-316d6101-5146-486d-917b-e93b8b20d248.PNG)|
@@ -72,7 +73,7 @@ The complete installment of the drone with connected receiver, motor is shown as
 |:--:|
 | *Footage of Drone Flying* |
 
-## 3. Drone Regulations
+## 4. Drone Regulations
 The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
 
 * Download FAA's B4UFLY Mobile App, which provides real-time information about airspace restrictions and other information to help you fly safely   https://www.faa.gov/uas/recreational_fliers/where_can_i_fly/b4ufly/
