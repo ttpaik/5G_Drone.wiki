@@ -30,7 +30,7 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 | 5G Android Phone | Provided by Project Sponsor (Client) | Samsung Galaxy A32 5G|
 | 5G SIM Card     | Provided by Project Sponsor (Client)| Provider: AT&T (unlimited, unthrottled, 5G service)
 
-## Image of Components
+### Image of Components
 |![drone body](https://user-images.githubusercontent.com/60190424/166828023-316d6101-5146-486d-917b-e93b8b20d248.PNG)|
 |:--:|
 | *Image of Drone Body* |
@@ -47,7 +47,7 @@ The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, 
 |![phone](https://user-images.githubusercontent.com/60190424/166830061-a53f44de-d39b-4536-9614-4fc040be4209.PNG)|
 | *Image of 5G Android Phone* |
 
-## Set-Up
+### Set-Up
 For putting together the drone parts from the kit, we referred to the video of the drone kit product: https://www.amazon.com/vdp/e81eeb54f7d24da7b81d0e13521938b6?product=B0824RHXZN&ref=cm_sw_em_r_ib_dtVeAsykkK6Szlc
 
 The Flight control unit has many ports, that are organized as follows.
@@ -67,7 +67,7 @@ The complete installment of the drone with connected receiver, motor is shown as
 | *Radiolink-EN application for pairing and configuration of transmitter* |
 | *Application can be connect to transmitter/controller to change flight control and settings* |
 
-## Drone Footage
+### Drone Footage
 |https://user-images.githubusercontent.com/60190424/166836968-b9c5d7f5-12df-4502-8ffd-ff80964e4b40.mp4|
 |:--:|
 | *Footage of Drone Flying* |
