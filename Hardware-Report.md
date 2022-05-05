@@ -2,10 +2,10 @@
 
 ---
 
-## Overview
+## 1. Overview
 The hardware for this project includes a DIY DJI F450 QwinOut QuadCopter Drone, and a Samsung Galaxy A32 5G Android phone for collection of 5G network upload/download speed at various altitudes and conditions. For the purpose of data collection, other types of 5G phones can be attached to any kind of drone to complete this process. Our selection of these specific drone and phone was due to the recommendation of our client, and to fit the budget of $500 that was given for this project.
 
-## Bill of Materials
+## 2. Bill of Materials
 ### Drone
 | Item | Cost | Notes |
 | ---         |     ---     |          --- |
@@ -72,7 +72,7 @@ The complete installment of the drone with connected receiver, motor is shown as
 |:--:|
 | *Footage of Drone Flying* |
 
-## Drone Regulations
+## 3. Drone Regulations
 The biggest challenge in collecting data comes from the regulations that the Federal Aviation Administration (FAA) has in flying a drone. Drones are allowed to fly in both controlled and uncontrolled airspace, but with different requirements. For flying under 400 feet, a real-time authorization is available when submitting to the FAA, but over 400 feet will need a "further coordination request" and applied up to 90 days in advance before the flight.
 
 * Download FAA's B4UFLY Mobile App, which provides real-time information about airspace restrictions and other information to help you fly safely   https://www.faa.gov/uas/recreational_fliers/where_can_i_fly/b4ufly/
