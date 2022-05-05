@@ -106,9 +106,6 @@ set up  ```val testConfigBgScan =  "..."```
 
 Then the phone app should be functioning 
 
-
-Then the phone app should be functioning 
-
 ## 2. Usage
 
 To run speed tests:
