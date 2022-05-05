@@ -127,7 +127,21 @@ The purpose of our website is to provide insight to our project.
 Our website visualizes collected data, gives network speed predictions and provides background information about both the team and the project.
 
 ## 1. Flow Chart
-<img width="531" alt="Screen Shot 2022-05-04 at 6 54 56 PM" src="https://user-images.githubusercontent.com/74872384/166838382-be89d240-ed8d-41f0-aedd-cc8c34b17b84.png">
+<img width="531" alt="Screen Shot 2022-05-04 at 6 54 56 PM" src="https://user-images.githubusercontent.com/56105708/166843535-9533778e-b23b-4d8f-831f-6af3a4cc2710.png">
+
+Because our web app uses the Flask framework, we are able to connect Python files with HTML files along with JavaScript files. 
+
+With that being said, as pictured on our flow chart above, the main file that renders the HTML templates is named main.py.
+
+This is also where the main file loads in a the machine learning model from the predict.py file. 
+
+There are three HTML templates: index.html (home page), pred.html (prediction map page accessible from home page) and visual.html (data visualization page accessible from home page).
+
+These HTML templates make use of files stored in the /static directory which contains other sub directories.
+
+These sub directories include the img, fonts, css and js.
+
+The source/js sub directory includes index.js (used to load and process interactions with prediction map page), main.js and plugins.js.
 
 ## 2. Installation
 
