@@ -132,9 +132,11 @@ The source code for this will be found in the "master" branch.
 
 This Phone app uses the Android studio buildup with js, kotlin, gradle, and java
 
-To install this app you have to download it PLease follow the following steps
+To install this app you have to download it Please follow the following steps
 
-First, Download android studio and the mobileapplication branch.
+First, Download android studio and the mobileapplication branch and the OOKLA sdk file
+
+
 
 In the google_maps_api.xml file, replace the exclamation mark (!) symbols located on lines 23 with your Google api keys
 
